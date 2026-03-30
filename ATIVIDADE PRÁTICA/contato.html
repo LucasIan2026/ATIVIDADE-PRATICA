@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+</head>
+<body>
+    <h1>Fale Comigo</h1>
+    <form action="sucesso.html">
+    <!--Campos Obrigatórios-->
+    <label>Nome:</label> <br>
+    <input type="text" name="nome" required><br>
+
+    <label>Email:</label><br>
+    <input type="email" name="email"required><br>
+
+    <label>Telefone:</label><br>
+    <input type="tel" name="telefone"><br>
+
+    <label>Assunto:</label><br>
+    <input type="text" name="assunto" required><br>
+
+    <label>Mensagem:</label><br>
+    <textarea name="mensagem" required></textarea><br>
+
+    <!--Lista Suspensa-->
+    <label>Motivo do Contato:</label><br>
+    <select name="motivo">
+        <option value="Dúvida">Dúvida</option>
+<option value="trabalho">Treabalho</option>
+<option value="parceria">Parceria</option>
+<option value="outro">Outro</option>
+    </select>
+    <br>
+     <label>Data:</label><br>
+<input type="date"><br>
+
+    <!--Botões-->
+    <button type="submit">Enviar</button>
+    <button type="reset">Limpar</button>
+    </form>
+</body>
+</html>
